@@ -20,6 +20,7 @@ React 19 + TypeScript SPA built with Vite. Uses Tailwind CSS v4 (CSS-first confi
 **Entry flow:** `index.html` → `src/main.tsx` → `ThemeProvider` → `App`
 
 **Key directories:**
+
 - `src/components/ui/` — shadcn/ui components (added via CLI)
 - `src/components/` — app-level components (e.g., `theme-provider.tsx`)
 - `src/lib/utils.ts` — `cn()` utility (clsx + tailwind-merge)
